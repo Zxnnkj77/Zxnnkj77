@@ -1,6 +1,6 @@
 # Hi, I'm Jenny!
 
-I'm a sophomore at Brown studying physics and math. I'm currently doing research in computational physics and machine learning, and learning more about quantum computing.
+I'm a student at Brown studying physics and math.
 
 ## Projects
 
