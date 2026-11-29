@@ -5,5 +5,5 @@ I'm a sophomore at Brown studying physics and math. I'm currently doing research
 ## Projects
 
 - [H-alpha synthetic camera](https://github.com/Zxnnkj77/3d-2d-Diagnostic-) — my computational plasma physics project from Stony Brook.
-- Bloom — a smart plant pot startup I co-founded. [This repo](https://github.com/Zxnnkj77/Bloom_pot_model) is for the plant model and watering controller. We also have separate repositories for the app and website.
-- [Brown Safety Hub](https://github.com/Zxnnkj77/brown-safety-hub) — a small campus safety project.
+- [Bloom pot model](https://github.com/Zxnnkj77/Bloom_pot_model) — an early prototype of the plant model and watering controller for a startup I co-founded. I've been working on a newer version that isn't public yet.
+- [Card counting trainer](https://github.com/Zxnnkj77/cards-counting) — a little browser-based project I made for fun to practice Hi-Lo card counting.
