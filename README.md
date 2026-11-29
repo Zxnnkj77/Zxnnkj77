@@ -1,12 +1,9 @@
 # Hi, I'm Jenny!
 
-I'm studying physics and math at Brown. Most of my time goes into research, building things, and figuring out how physical systems work. Lately I've been interested in scientific ML and quantum computing.
+I'm a sophomore at Brown studying physics and math. I'm currently doing research in computational physics and machine learning, and learning more about quantum computing.
 
-A few projects I've worked on:
+## Projects
 
-- [H-alpha synthetic camera](https://github.com/Zxnnkj77/3d-2d-Diagnostic-) — computational plasma physics, turning 3D simulations into synthetic images.
-- [Bloom](https://github.com/Zxnnkj77/Bloom_pot_model) — the sensing and watering controller for a plant-care startup I co-founded.
-- [Real estate analytics](https://github.com/Zxnnkj77/Quick-sizing-real-estate) — a tool for underwriting and evaluating real estate deals.
-- [Brown Safety Hub](https://github.com/Zxnnkj77/brown-safety-hub) — a campus safety project.
-
-I do most of my research in Python, with some C and a lot of LaTeX.
+- [H-alpha synthetic camera](https://github.com/Zxnnkj77/3d-2d-Diagnostic-) — my computational plasma physics project from Stony Brook.
+- Bloom — a smart plant pot startup I co-founded. [This repo](https://github.com/Zxnnkj77/Bloom_pot_model) is for the plant model and watering controller. We also have separate repositories for the app and website.
+- [Brown Safety Hub](https://github.com/Zxnnkj77/brown-safety-hub) — a small campus safety project.
