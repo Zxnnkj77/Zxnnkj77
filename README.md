@@ -1,16 +1,23 @@
-## Hi there 👋
+# Jenny Zhu
 
-<!--
-**Zxnnkj77/Zxnnkj77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Physics and mathematics undergraduate at Brown University. I am interested in computational physics, scientific machine learning, quantum computing, and intelligent physical systems.
 
-Here are some ideas to get you started:
+I enjoy turning mathematical and physical models into reproducible computational experiments, with an emphasis on numerical validation, uncertainty, and reliable data.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+| Project | Focus |
+| --- | --- |
+| [Synthetic H-alpha Camera](https://github.com/Zxnnkj77/3d-2d-Diagnostic-) | Numerical radiative transfer and synthetic diagnostics from 3D plasma simulations; Python and C. |
+| [Bloom Pot Controller](https://github.com/Zxnnkj77/Bloom_pot_model) | Sensor-driven irrigation, deterministic controller replay, data validation, and offline parameter calibration. |
+| [Real Estate Analytics Dashboard](https://github.com/Zxnnkj77/Quick-sizing-real-estate) | Quantitative underwriting, capital-stack calculations, and an interactive analytics interface. |
+| [Brown Safety Hub](https://github.com/Zxnnkj77/brown-safety-hub) | Campus safety platform prototype using TypeScript, React, Express, and PostgreSQL. |
+
+## Technical interests
+
+- Scientific computing and numerical modeling
+- Bayesian inference and scientific machine learning
+- Quantum information and computational physics
+- Instrumentation, sensing, and control systems
+
+**Tools:** Python, C, NumPy, SciPy, PyTorch, Git, Linux/HPC, and LaTeX.
